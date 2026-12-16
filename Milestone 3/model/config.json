@@ -1,0 +1,55 @@
+{
+    "sample_rate": 100,
+    "epoch_sec": 30,
+    "n_samples": 3000,
+    "channel": "EEG Fpz-Cz",
+    "mean": -1.3849797842450845e-08,
+    "std": 1.7962868971098127e-05,
+    "clip": 10,
+    "bandpass": [
+        0.3,
+        35.0
+    ],
+    "butter_order": 4,
+    "classes": [
+        "W",
+        "N1",
+        "N2",
+        "N3",
+        "REM"
+    ],
+    "sequence_length": 5,
+    "train_subjects": [
+        "SC401",
+        "SC402",
+        "SC403",
+        "SC404",
+        "SC405",
+        "SC406",
+        "SC407",
+        "SC411"
+    ],
+    "val_subjects": [
+        "SC400",
+        "SC410"
+    ],
+    "test_subjects": [
+        "SC408",
+        "SC409"
+    ],
+    "seed": 42,
+    "best_model": "CNN + Transformer",
+    "best_configuration": "CNN_plus_Transformer",
+    "checkpoint": "best_model.pth",
+    "preprocessing_note": "Butterworth zero-phase filtering per 30-s epoch; use same at inference",
+    "validation_metrics": {
+        "accuracy": 0.8715177713736791,
+        "kappa": 0.8229308851492494,
+        "macro_f1": 0.8331753587383158,
+        "f1_W": 0.8980842911877395,
+        "f1_N1": 0.550063371356147,
+        "f1_N2": 0.9105869445968184,
+        "f1_N3": 0.9161041465766635,
+        "f1_REM": 0.8910380399742102
+    }
+}
